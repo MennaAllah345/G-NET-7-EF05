@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "G-NET-7-EF05": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
